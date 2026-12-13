@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ordjony.Orleans.Pgx.Core\Ordjony.Orleans.Pgx.Core.csproj" />
+    <ProjectReference Include="..\Ordjony.Orleans.Pgx.TestSupport\Ordjony.Orleans.Pgx.TestSupport.csproj" />
+  </ItemGroup>
+
+</Project>

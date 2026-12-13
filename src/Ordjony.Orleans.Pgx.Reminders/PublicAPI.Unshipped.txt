@@ -1,0 +1,4 @@
+#nullable enable
+Ordjony.Orleans.Pgx.PgxRemindersBuilderExtensions
+static Ordjony.Orleans.Pgx.PgxRemindersBuilderExtensions.AddReminders(this Ordjony.Orleans.Pgx.IPgxMigrationBuilder! builder) -> Ordjony.Orleans.Pgx.IPgxMigrationBuilder!
+static Ordjony.Orleans.Pgx.PgxRemindersBuilderExtensions.AddReminders(this Ordjony.Orleans.Pgx.IPgxSiloBuilder! builder) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!

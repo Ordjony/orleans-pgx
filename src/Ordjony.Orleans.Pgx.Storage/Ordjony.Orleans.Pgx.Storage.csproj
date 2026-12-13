@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>PostgreSQL grain storage for Orleans: System.Text.Json state stored as jsonb, using Npgsql.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ordjony.Orleans.Pgx.Server\Ordjony.Orleans.Pgx.Server.csproj" />
+  </ItemGroup>
+
+</Project>

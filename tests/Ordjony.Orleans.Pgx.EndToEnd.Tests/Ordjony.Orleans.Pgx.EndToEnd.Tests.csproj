@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ordjony.Orleans.Pgx.Clustering\Ordjony.Orleans.Pgx.Clustering.csproj" />
+    <ProjectReference Include="..\..\src\Ordjony.Orleans.Pgx.Reminders\Ordjony.Orleans.Pgx.Reminders.csproj" />
+    <ProjectReference Include="..\..\src\Ordjony.Orleans.Pgx.Storage\Ordjony.Orleans.Pgx.Storage.csproj" />
+    <ProjectReference Include="..\Ordjony.Orleans.Pgx.TestSupport\Ordjony.Orleans.Pgx.TestSupport.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Orleans.Sdk" />
+    <PackageReference Include="Microsoft.Orleans.TestingHost" />
+  </ItemGroup>
+
+</Project>

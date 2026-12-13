@@ -1,0 +1,47 @@
+#nullable enable
+const Ordjony.Orleans.Pgx.Migrations.PgxMigrationScripts.DefaultFolder = "Migrations" -> string!
+const Ordjony.Orleans.Pgx.PgxOrleansDefaults.Schema = "orln" -> string!
+const Ordjony.Orleans.Pgx.PgxOrleansDefaults.ServiceKey = "Ordjony.Orleans.Pgx" -> string!
+Ordjony.Orleans.Pgx.IPgxClientBuilder
+Ordjony.Orleans.Pgx.IPgxMigrationBuilder
+Ordjony.Orleans.Pgx.IPgxOrleansBuilder
+Ordjony.Orleans.Pgx.IPgxOrleansBuilder.Services.get -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+Ordjony.Orleans.Pgx.IPgxSiloBuilder
+Ordjony.Orleans.Pgx.Migrations.IPgxOrleansModule
+Ordjony.Orleans.Pgx.Migrations.IPgxOrleansModule.Name.get -> string!
+Ordjony.Orleans.Pgx.Migrations.IPgxOrleansModule.Scripts.get -> System.Collections.Generic.IReadOnlyList<Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript!>!
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.<Clone>$() -> Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript!
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Deconstruct(out int Version, out string! Name, out string! Sql) -> void
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Equals(Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript? other) -> bool
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Name.get -> string!
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Name.init -> void
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.PgxMigrationScript(int Version, string! Name, string! Sql) -> void
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Sql.get -> string!
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Sql.init -> void
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Version.get -> int
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Version.init -> void
+Ordjony.Orleans.Pgx.Migrations.PgxMigrationScripts
+Ordjony.Orleans.Pgx.PgxOrleansBuilderExtensions
+Ordjony.Orleans.Pgx.PgxOrleansClientBuilderExtensions
+Ordjony.Orleans.Pgx.PgxOrleansDataSourceServiceCollectionExtensions
+Ordjony.Orleans.Pgx.PgxOrleansDefaults
+Ordjony.Orleans.Pgx.PgxOrleansOptions
+Ordjony.Orleans.Pgx.PgxOrleansOptions.ConfigureDataSource.get -> System.Action<Npgsql.NpgsqlDataSourceBuilder!>?
+Ordjony.Orleans.Pgx.PgxOrleansOptions.ConfigureDataSource.set -> void
+Ordjony.Orleans.Pgx.PgxOrleansOptions.ConnectionString.get -> string?
+Ordjony.Orleans.Pgx.PgxOrleansOptions.ConnectionString.set -> void
+Ordjony.Orleans.Pgx.PgxOrleansOptions.PgxOrleansOptions() -> void
+override Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.Equals(object? obj) -> bool
+override Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.GetHashCode() -> int
+override Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.ToString() -> string!
+static Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.operator !=(Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript? left, Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript? right) -> bool
+static Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript.operator ==(Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript? left, Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript? right) -> bool
+static Ordjony.Orleans.Pgx.Migrations.PgxMigrationScripts.FromEmbeddedResources(System.Reflection.Assembly! assembly, string! folder = "Migrations") -> System.Collections.Generic.IReadOnlyList<Ordjony.Orleans.Pgx.Migrations.PgxMigrationScript!>!
+static Ordjony.Orleans.Pgx.PgxOrleansBuilderExtensions.AddModule<TBuilder>(this TBuilder builder, Ordjony.Orleans.Pgx.Migrations.IPgxOrleansModule! module) -> TBuilder
+static Ordjony.Orleans.Pgx.PgxOrleansClientBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.IClientBuilder! builder, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Ordjony.Orleans.Pgx.IPgxClientBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansClientBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.IClientBuilder! builder, Npgsql.NpgsqlDataSource! dataSource) -> Ordjony.Orleans.Pgx.IPgxClientBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansClientBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.IClientBuilder! builder, System.Action<Ordjony.Orleans.Pgx.PgxOrleansOptions!>! configure) -> Ordjony.Orleans.Pgx.IPgxClientBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansDataSourceServiceCollectionExtensions.AddPgxOrleansDataSource(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Ordjony.Orleans.Pgx.PgxOrleansDataSourceServiceCollectionExtensions.AddPgxOrleansDataSource(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Npgsql.NpgsqlDataSource! dataSource) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+static Ordjony.Orleans.Pgx.PgxOrleansDataSourceServiceCollectionExtensions.AddPgxOrleansDataSource(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Ordjony.Orleans.Pgx.PgxOrleansOptions!>! configure) -> Microsoft.Extensions.DependencyInjection.IServiceCollection!

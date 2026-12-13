@@ -1,0 +1,41 @@
+#nullable enable
+Ordjony.Orleans.Pgx.IPgxOrleansMigrator
+Ordjony.Orleans.Pgx.IPgxOrleansMigrator.GetPendingMigrationsAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task<System.Collections.Generic.IReadOnlyList<Ordjony.Orleans.Pgx.PendingMigration!>!>!
+Ordjony.Orleans.Pgx.IPgxOrleansMigrator.MigrateAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+Ordjony.Orleans.Pgx.PendingMigration
+Ordjony.Orleans.Pgx.PendingMigration.<Clone>$() -> Ordjony.Orleans.Pgx.PendingMigration!
+Ordjony.Orleans.Pgx.PendingMigration.Deconstruct(out string! Module, out int Version, out string! Name) -> void
+Ordjony.Orleans.Pgx.PendingMigration.Equals(Ordjony.Orleans.Pgx.PendingMigration? other) -> bool
+Ordjony.Orleans.Pgx.PendingMigration.Module.get -> string!
+Ordjony.Orleans.Pgx.PendingMigration.Module.init -> void
+Ordjony.Orleans.Pgx.PendingMigration.Name.get -> string!
+Ordjony.Orleans.Pgx.PendingMigration.Name.init -> void
+Ordjony.Orleans.Pgx.PendingMigration.PendingMigration(string! Module, int Version, string! Name) -> void
+Ordjony.Orleans.Pgx.PendingMigration.Version.get -> int
+Ordjony.Orleans.Pgx.PendingMigration.Version.init -> void
+Ordjony.Orleans.Pgx.PgxMigrationException
+Ordjony.Orleans.Pgx.PgxMigrationException.PgxMigrationException() -> void
+Ordjony.Orleans.Pgx.PgxMigrationException.PgxMigrationException(string! message) -> void
+Ordjony.Orleans.Pgx.PgxMigrationException.PgxMigrationException(string! message, System.Exception! innerException) -> void
+Ordjony.Orleans.Pgx.PgxOrleansServiceCollectionExtensions
+Ordjony.Orleans.Pgx.PgxOrleansServiceProviderExtensions
+Ordjony.Orleans.Pgx.PgxOrleansSiloBuilderExtensions
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException.PendingMigrations.get -> System.Collections.Generic.IReadOnlyList<Ordjony.Orleans.Pgx.PendingMigration!>!
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException.PgxSchemaNotMigratedException() -> void
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException.PgxSchemaNotMigratedException(string! message) -> void
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException.PgxSchemaNotMigratedException(string! message, System.Exception! innerException) -> void
+Ordjony.Orleans.Pgx.PgxSchemaNotMigratedException.PgxSchemaNotMigratedException(System.Collections.Generic.IReadOnlyList<Ordjony.Orleans.Pgx.PendingMigration!>! pendingMigrations) -> void
+override Ordjony.Orleans.Pgx.PendingMigration.Equals(object? obj) -> bool
+override Ordjony.Orleans.Pgx.PendingMigration.GetHashCode() -> int
+override Ordjony.Orleans.Pgx.PendingMigration.ToString() -> string!
+static Ordjony.Orleans.Pgx.PendingMigration.operator !=(Ordjony.Orleans.Pgx.PendingMigration? left, Ordjony.Orleans.Pgx.PendingMigration? right) -> bool
+static Ordjony.Orleans.Pgx.PendingMigration.operator ==(Ordjony.Orleans.Pgx.PendingMigration? left, Ordjony.Orleans.Pgx.PendingMigration? right) -> bool
+static Ordjony.Orleans.Pgx.PgxOrleansServiceCollectionExtensions.AddPgxOrleans(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Ordjony.Orleans.Pgx.IPgxMigrationBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansServiceCollectionExtensions.AddPgxOrleans(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Npgsql.NpgsqlDataSource! dataSource) -> Ordjony.Orleans.Pgx.IPgxMigrationBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansServiceCollectionExtensions.AddPgxOrleans(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Ordjony.Orleans.Pgx.PgxOrleansOptions!>! configure) -> Ordjony.Orleans.Pgx.IPgxMigrationBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansServiceProviderExtensions.MigratePgxOrleansAsync(this System.IServiceProvider! services, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.Task!
+static Ordjony.Orleans.Pgx.PgxOrleansSiloBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.ISiloBuilder! builder, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansSiloBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.ISiloBuilder! builder, Npgsql.NpgsqlDataSource! dataSource) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansSiloBuilderExtensions.UsePgxOrleans(this Orleans.Hosting.ISiloBuilder! builder, System.Action<Ordjony.Orleans.Pgx.PgxOrleansOptions!>! configure) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!
+static Ordjony.Orleans.Pgx.PgxOrleansSiloBuilderExtensions.ValidateSchemaOnStartup(this Ordjony.Orleans.Pgx.IPgxSiloBuilder! builder) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!

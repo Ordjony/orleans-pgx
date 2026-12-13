@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>PostgreSQL membership table for Orleans silos and gateway list provider for Orleans clients, using Npgsql.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ordjony.Orleans.Pgx.Client\Ordjony.Orleans.Pgx.Client.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Orleans.Core" />
+  </ItemGroup>
+
+</Project>
