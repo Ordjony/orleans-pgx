@@ -1,0 +1,10 @@
+#nullable enable
+Ordjony.Orleans.Pgx.PgxGrainStorageBuilderExtensions
+Ordjony.Orleans.Pgx.PgxGrainStorageOptions
+Ordjony.Orleans.Pgx.PgxGrainStorageOptions.PgxGrainStorageOptions() -> void
+Ordjony.Orleans.Pgx.PgxGrainStorageOptions.SerializerOptions.get -> System.Text.Json.JsonSerializerOptions!
+Ordjony.Orleans.Pgx.PgxGrainStorageOptions.SerializerOptions.set -> void
+static Ordjony.Orleans.Pgx.PgxGrainStorageBuilderExtensions.AddGrainStorage(this Ordjony.Orleans.Pgx.IPgxMigrationBuilder! builder) -> Ordjony.Orleans.Pgx.IPgxMigrationBuilder!
+static Ordjony.Orleans.Pgx.PgxGrainStorageBuilderExtensions.AddGrainStorage(this Ordjony.Orleans.Pgx.IPgxSiloBuilder! builder, string! name, System.Action<Ordjony.Orleans.Pgx.PgxGrainStorageOptions!>? configure = null) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!
+static Ordjony.Orleans.Pgx.PgxGrainStorageBuilderExtensions.AddGrainStorageAsDefault(this Ordjony.Orleans.Pgx.IPgxSiloBuilder! builder, System.Action<Ordjony.Orleans.Pgx.PgxGrainStorageOptions!>? configure = null) -> Ordjony.Orleans.Pgx.IPgxSiloBuilder!
+static Ordjony.Orleans.Pgx.PgxGrainStorageOptions.CreateDefaultSerializerOptions() -> System.Text.Json.JsonSerializerOptions!

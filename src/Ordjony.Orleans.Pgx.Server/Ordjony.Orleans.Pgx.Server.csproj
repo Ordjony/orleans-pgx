@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Description>Silo and migration-host registration for Ordjony.Orleans.Pgx: the schema migration runner and the opt-in silo schema check.</Description>
+    <RootNamespace>Ordjony.Orleans.Pgx</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Ordjony.Orleans.Pgx.Client\Ordjony.Orleans.Pgx.Client.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Orleans.Runtime" />
+  </ItemGroup>
+
+</Project>
